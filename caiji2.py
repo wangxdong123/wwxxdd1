@@ -66,6 +66,7 @@ SOURCES = [
 {'key':'mtzy','name':'茅台','api':'https://caiji.maotaizy.cc/api.php/provide/vod'},
 {'key':'sdzy','name':'速度','api':'https://sdzyapi.com/api.php/provide/vod'}, 
 {'key':'wujin','name':'无尽','api':'https://api.wujinapi.cc/api.php/provide/vod'}
+
 ]
 
 BLOCKED_CATEGORIES = {
