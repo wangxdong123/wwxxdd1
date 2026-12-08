@@ -37,15 +37,19 @@ HOME_LIST_WORKERS = 4
 SOURCES = [
 {'key':'hdzyk','name':'优质','api':'https://api.yyzy-tv.vip/inc/apijson.php?ac=list'},
 {'key':'maoyan','name':'猫眼1','type':1,'api':'https://maoyanzy.com/api.php/provide/vod/'},
-{'key':'maoyan2','name':'猫眼2','type':1,'api':'https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/'},
-{'key':'ffzy','name':'非','type':1,'api':'https://api.ffzyapi.com/api.php/provide/vod/'},
+{'key':'zy60','name':'361','type':1,'api':'https://360zyzz.com/api.php/provide/vod/'},
+{'key':'zy0b','name':'362','type':1,'api':'https://360zy.com/api.php/provide/vod/'},
+{'key':'zy0c','name':'363','type':1,'api':'https://360zy.tv/api.php/provide/vod/'},
+
+{'key':'mdzy','name':'魔都','type':1,'api':'https://www.mdzyapi.com/api.php/provide/vod/'},
+{'key':'gszy','name':'光速','type':1,'api':'https://api.guangsuapi.com/api.php/provide/vod/'},
+{'key':'maoyan','name':'猫眼1','type':1,'api':'https://maoyanzy.com/api.php/provide/vod/'},
 {'key':'mdzy','name':'魔都','type':1,'api':'https://www.mdzyapi.com/api.php/provide/vod/'},
 {'key':'gszy','name':'光速','type':1,'api':'https://api.guangsuapi.com/api.php/provide/vod/'},
 {'key':'jyzy','name':'金鹰','type':1,'api':'https://jyzyapi.com/api.php/provide/vod/'},
 {'key':'zdzy','name':'最大','type':1,'api':'https://api.zuidapi.com/api.php/provide/vod/'},
 {'key':'hhzy','name':'豪华','type':1,'api':'https://hhzyapi.com/api.php/provide/vod/'},
 {'key':'subo','name':'速播','type':1,'api':'https://subocj.com/api.php/provide/vod/'},
-{'key':'hsys','name':'黑色','type':1,'api':'https://www.heiliaozyapi.com/api.php/provide/vod/'},
 {'key':'dazhong','name':'大众','type':1,'api':'https://cdn.dzzyapi.com/api.php/provide/vod/'},
 {'key':'juliang','name':'巨量','type':1,'api':'https://api.juliang.live/api/provide/vod/'},
 {'key':'jisu','name':'极速','api':'https://jszyapi.com/api.php/provide/vod'},
@@ -60,7 +64,6 @@ SOURCES = [
 {'key':'wsyzy','name':'无水印','api':'https://api.wsyzy.net/api.php/provide/vod'},
 {'key':'mtzy','name':'茅台','api':'https://caiji.maotaizy.cc/api.php/provide/vod'},
 {'key':'sdzy','name':'速度','api':'https://sdzyapi.com/api.php/provide/vod'}, 
-{'key':'wujin','name':'无尽','api':'https://api.wujinapi.cc/api.php/provide/vod'},
 ]
 
 BLOCKED_CATEGORIES = {
