@@ -36,14 +36,29 @@ HOME_LIST_WORKERS = 4
 
 SOURCES = [
 
-{'key':'hdzyk','name':'优质','api':'https://api.yyzy-tv.vip/inc/apijson.php?ac=list'},
-{'key':'xigua','name':'西瓜','type':1,'api':'https://caiji.xgzyapi.com/api.php/provide/vod/'},
-{'key':'zy360','name':'361','type':1,'api':'https://360zyzz.com/api.php/provide/vod/'},
-{'key':'zy360b','name':'362','type':1,'api':'https://360zy.com/api.php/provide/vod/'},
-{'key':'zy360c','name':'363','type':1,'api':'https://360zy.tv/api.php/provide/vod/'},
-{'key':'maoyan','name':'猫眼1','type':1,'api':'https://maoyanzy.com/api.php/provide/vod/'},
-{'key':'maoyan2','name':'猫眼2','type':1,'api':'https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/'},
 
+{'key':'mdzy','name':'魔都','type':1,'api':'https://www.mdzyapi.com/api.php/provide/vod/'},
+{'key':'gszy','name':'光速','type':1,'api':'https://api.guangsuapi.com/api.php/provide/vod/'},
+{'key':'jyzy','name':'金鹰','type':1,'api':'https://jyzyapi.com/api.php/provide/vod/'},
+{'key':'zdzy','name':'最大','type':1,'api':'https://api.zuidapi.com/api.php/provide/vod/'},
+{'key':'hhzy','name':'豪华','type':1,'api':'https://hhzyapi.com/api.php/provide/vod/'},
+{'key':'subo','name':'速播','type':1,'api':'https://subocj.com/api.php/provide/vod/'},
+{'key':'hsys','name':'黑色','type':1,'api':'https://www.heiliaozyapi.com/api.php/provide/vod/'},
+{'key':'dazhong','name':'大众','type':1,'api':'https://cdn.dzzyapi.com/api.php/provide/vod/'},
+{'key':'juliang','name':'巨量','type':1,'api':'https://api.juliang.live/api/provide/vod/'},
+{'key':'jisu','name':'极速','api':'https://jszyapi.com/api.php/provide/vod'},
+{'key':'ty','name':'天涯','api':'https://tyyszyapi.com/api.php/provide/vod'},
+{'key':'hhzy','name':'火狐','api':'https://hhzyapi.com/api.php/provide/vod'},
+{'key':'myzy','name':'猫眼','api':'https://api.maoyanapi.top/api.php/provide/vod'},
+{'key':'hnzy','name':'红牛','api':'https://www.hongniuzy2.com/api.php/provide/vod'},
+{'key':'uku','name':'优酷','api':'https://api.ukuapi88.com/api.php/provide/vod'},
+{'key':'guangsu','name':'光速','api':'https://api.guangsuapi.com/api.php/provide/vod'},
+{'key':'nnzy','name':'牛牛','api':'https://api.niuniuzy.me/api.php/provide/vod'},
+{'key':'dzzy','name':'大众','api':'https://cdn.dzzyapi.com/api.php/provide/vod'},
+{'key':'wsyzy','name':'无水印','api':'https://api.wsyzy.net/api.php/provide/vod'},
+{'key':'mtzy','name':'茅台','api':'https://caiji.maotaizy.cc/api.php/provide/vod'},
+{'key':'sdzy','name':'速度','api':'https://sdzyapi.com/api.php/provide/vod'}, 
+{'key':'wujin','name':'无尽','api':'https://api.wujinapi.cc/api.php/provide/vod'},
 
 ]
 
