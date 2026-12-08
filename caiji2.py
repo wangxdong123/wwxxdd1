@@ -36,15 +36,6 @@ HOME_LIST_WORKERS = 4
 
 SOURCES = [
 {'key':'hdzyk','name':'优质','api':'https://api.yyzy-tv.vip/inc/apijson.php?ac=list'},
-{'key':'xigua','name':'西瓜','type':1,'api':'https://caiji.xgzyapi.com/api.php/provide/vod/'},
-{'key':'zy360','name':'361','type':1,'api':'https://360zyzz.com/api.php/provide/vod/'},
-{'key':'zy360b','name':'362','type':1,'api':'https://360zy.com/api.php/provide/vod/'},
-{'key':'zy360c','name':'363','type':1,'api':'https://360zy.tv/api.php/provide/vod/'},
-{'key':'maoyan','name':'猫眼1','type':1,'api':'https://maoyanzy.com/api.php/provide/vod/'},
-{'key':'maoyan2','name':'猫眼2','type':1,'api':'https://api.maoyanapi.top/api.php/provide/vod/from/mym3u8/'},
-{'key':'ffzy','name':'非','type':1,'api':'https://api.ffzyapi.com/api.php/provide/vod/'},
-{'key':'mdzy','name':'魔都','type':1,'api':'https://www.mdzyapi.com/api.php/provide/vod/'},
-{'key':'gszy','name':'光速','type':1,'api':'https://api.guangsuapi.com/api.php/provide/vod/'},
 {'key':'jyzy','name':'金鹰','type':1,'api':'https://jyzyapi.com/api.php/provide/vod/'},
 {'key':'zdzy','name':'最大','type':1,'api':'https://api.zuidapi.com/api.php/provide/vod/'},
 {'key':'hhzy','name':'豪华','type':1,'api':'https://hhzyapi.com/api.php/provide/vod/'},
